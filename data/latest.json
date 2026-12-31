@@ -1,19 +1,19 @@
 {
   "status": "available",
-  "as_of": "2026-12-29",
-  "retrieved_at": "2026-12-30T06:27:12.357341+00:00",
+  "as_of": "2026-12-30",
+  "retrieved_at": "2026-12-31T06:22:06.701856+00:00",
   "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&_format=csv",
-  "source_sha256": "36025114f4665983ecab960b5993cff296b8adef8524576639f16ffe607e474c",
+  "source_sha256": "db998b511ab50d8193a9b992c840b936eed09f12ddb7d4d0bf1e340caa9f534c",
   "par": [
-    0.0463,
-    0.0475,
-    0.048499999999999995,
-    0.048600000000000004,
-    0.0489,
-    0.049699999999999994,
-    0.0507,
-    0.054900000000000004,
-    0.0546
+    0.0462,
+    0.047400000000000005,
+    0.0483,
+    0.0484,
+    0.0487,
+    0.0495,
+    0.0506,
+    0.055,
+    0.0547
   ],
   "tenors": [
     0.5,
