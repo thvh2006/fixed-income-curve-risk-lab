@@ -1,5 +1,6 @@
 {
-  "last_attempt": "2026-12-31T06:22:06.701856+00:00",
-  "status": "success",
-  "as_of": "2026-12-30"
+  "last_attempt": "2027-01-01T06:54:45.141577+00:00",
+  "status": "failed",
+  "error_type": "HTTPError",
+  "last_known_good_retained": true
 }
